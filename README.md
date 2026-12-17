@@ -7,3 +7,4 @@ A study planner.
 
 ## Run
 `pip install -r requirements.txt` then `python app.py`.
+
